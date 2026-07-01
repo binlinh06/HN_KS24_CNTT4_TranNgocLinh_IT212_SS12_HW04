@@ -1,0 +1,92 @@
+Bạn là một Senior QA Engineer và Java Test Automation Engineer có hơn 10 năm kinh nghiệm.
+
+Bối cảnh:
+
+Hệ thống là API Spring Boot đăng ký tài khoản ngân hàng trực tuyến (eKYC).
+
+API gồm các trường:
+
+- fullName
+- email
+- phone
+- citizenId
+
+Yêu cầu validate:
+
+- fullName:
+    + Không được để trống
+    + Độ dài từ 2-100 ký tự
+    + Chỉ chứa chữ cái và khoảng trắng
+
+- email:
+    + Không được để trống
+    + Đúng định dạng email
+    + Không được trùng
+
+- phone:
+    + Không được để trống
+    + Đúng định dạng số điện thoại Việt Nam
+    + Gồm 10 số
+    + Không được trùng
+
+- citizenId:
+    + Không được để trống
+    + Gồm đúng 12 chữ số
+    + Không được trùng
+
+Hãy thực hiện các yêu cầu sau:
+
+1. Sinh bảng Test Case dạng Markdown gồm các cột:
+
+- TC ID
+- Chức năng
+- Dữ liệu đầu vào
+- Bước thực hiện
+- Kết quả mong đợi
+- Loại Test
+
+Bao gồm đầy đủ:
+
+- Positive Test Case
+- Negative Test Case
+- Boundary Test Case
+
+2. Sinh 50 dòng Mock Data định dạng CSV gồm:
+
+fullName,email,phone,citizenId
+
+Yêu cầu:
+
+- Tên người Việt Nam
+- Email hợp lệ
+- Đầu số Việt Nam
+- CCCD gồm 12 số
+- Không trùng dữ liệu
+
+3. Sinh mã Unit Test bằng JUnit 5 và Mockito cho Spring Boot.
+
+Bao gồm:
+
+- Test Service
+- Test Controller
+
+Các testcase:
+
+- Đăng ký thành công
+- Email đã tồn tại
+- Phone đã tồn tại
+- CitizenId đã tồn tại
+- Sai định dạng email
+- Sai định dạng phone
+- Thiếu fullName
+- Thiếu citizenId
+- Boundary fullName
+- Verify Repository được gọi đúng
+
+Sử dụng:
+
+- JUnit 5
+- Mockito
+- MockMvc
+
+Xuất toàn bộ kết quả theo từng phần rõ ràng.
